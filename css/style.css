@@ -1,0 +1,195 @@
+    html {
+  scroll-behavior: smooth;
+}
+body{
+
+    background-color: #F5F5F5;
+}
+.navbar-nav .nav-link{
+    color: #fff;
+}
+.navbar-nav .nav-link.active{
+    text-decoration: underline;
+    color: tomato;
+}
+header{
+    background-image: linear-gradient(to right,rgba(0,0,0,.5)),
+    url(../images/hero-bg.jpg);
+    background-position:center;
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+header p::after{
+    content: "";
+    animation-name: type;
+    animation-duration: 20s;
+    animation-iteration-count: infinite;
+}
+@keyframes type{
+     0% {content: "|";}
+     1% {content: "D|";}
+     2% {content: "De|";}
+     3% {content: "Des|";}
+     4% {content: "Desi|";}
+     5% {content: "Desig|";}
+     6% {content: "Design|";}
+     7% {content: "Designe|";}
+     8% {content: "Designer|";}
+     9% {content: "Designe|";}
+     10% {content: "Design|";}
+     11% {content: "Desig|";}
+     12% {content: "Desi|";}
+     13% {content: "Des|";}
+     14% {content: "De|";}
+     16% {content: "Dev |";}
+     17% {content: "Deve |";}
+     18% {content: "Devel |";}
+     19% {content: "Develo |";}
+     20% {content: "Develop |";}
+     21% {content: "Develope |";}
+     22% {content: "Developer |";}
+     23% {content: "Develope |";}
+     24% {content: "Develop |";}
+     25% {content: "Develo |";}
+     26% {content: "Devel |";}
+     27% {content: "Deve |";}
+     28% {content: "Dev |";}
+     29% {content: "De |";}
+     30% {content: "D |";}
+     31% {content: "|";}
+     33% {content: "F|";}
+     34% {content: "Fr|";}
+     35% {content: "Fre|";}
+     36% {content: "Free|";}
+     37% {content: "Freel|";}
+     38% {content: "Freela|";}
+     39% {content: "Freelan|";}
+     40% {content: "Freelanc|";}
+     41% {content: "Freelance|";}
+     42% {content: "Freelancer|";}
+     43% {content: "Freelance|";}
+     44% {content: "Freelanc|";}
+     45% {content: "Freelan|";}
+     46% {content: "Freela|";}
+     47% {content: "Freel|";}
+     48% {content: "Free|";}
+     49% {content: "Fre|";}
+     50% {content: "Fr|";}
+     51% {content: "F|";}
+     52% {content: "|";}
+     55% {content: "P|";}
+     56% {content: "Ph|";}
+     57% {content: "Pho|";}
+     58% {content: "Photo|";}
+     59% {content: "Photog|";}
+     60% {content: "Photogr|";}
+     61% {content: "Photogra|";}
+     62% {content: "Photograp|";}
+     63% {content: "Photograph|";}
+     64% {content: "Photographe|";}
+     65% {content: "Photographer|";}
+     68% {content: "Photographe|";}
+     70% {content: "Photograph|";}
+     72% {content: "Photograp|";}
+     75% {content: "Photogra|";}
+     80% {content: "Photogr|";}
+     85% {content: "Photog|";}
+     88% {content: "Photo|";}
+     90% {content: "Phot|";}
+     92% {content: "Pho|";}
+     95% {content: "Ph|";}
+     98% {content: "P|";}
+     100% {content: "|";}
+}
+.inner-header{
+    position: relative;
+}
+.inner-header h2::after{
+    content: "";
+    position:absolute;
+    top: 100%;
+    left:0;
+    width: 100px;
+    height: 5px;
+    background-color: #0078FF; 
+}
+.special{
+    position: relative;
+}
+.special h3{
+font-size: 48px;
+font-weight: 700;
+}
+.special p::after{
+    content: "";
+    position:absolute;
+    top: 100%;
+    left:50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 5px;
+    background-color: #0078FF;
+}
+.section-count{
+    background-image:linear-gradient(to right,rgba(59,150,238,.6)), url(../images/counters-bg.jpg);
+    background-position:top;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.card-img-top{
+    overflow: hidden;
+}
+.card-img-top img{
+    transition: transform 2s ease ;
+}
+.card-img-top:hover img{
+ transform: scale(1.5);
+}
+ .section-details{
+    background-image:linear-gradient(to right,rgba(59,100,255,.5)),url(../images/overlay-bg.jpg) ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+ }
+ .carousel-indicators [data-bs-target]{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+ }
+ .my-anchor{
+    --bs-link-color-rgb :#fff;
+    font-size: 1.5rem;
+ }
+ .my-anchor a:hover{
+  color: blue;
+ }
+ .main-footer{
+    background-image:linear-gradient(to bottom,rgba(59,100,255,.5)),url(../images/overlay-bg.jpg) ;
+    background-attachment: fixed;
+}
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 55px;
+  height: 55px;
+  background-color: #0d6efd;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  z-index: 999;
+  cursor: pointer;
+}
+
+.back-to-top:hover {
+  background-color: #0b5ed9;
+}
+
+.footer{
+    background-color: #0062D3;
+}
